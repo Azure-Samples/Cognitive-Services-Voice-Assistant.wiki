@@ -1,3 +1,6 @@
-Links
-* Project [Open Source Voice Assistant for //build](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2)
-* [Darren's work items (dargilco)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Adargilco)
+Project [Open Source Voice Assistant for //build](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2)
+* [Chris' work (chschrae)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Achschrae)
+* [Olivier's work (olmidy)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Aolmidy)
+* [Fan's work (qfweiwei)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Aqfweiwei)
+* [Sajjad's work (splumber)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Asplumber)
+* [Darren's work (dargilco)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Adargilco)
