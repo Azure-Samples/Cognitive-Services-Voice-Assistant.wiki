@@ -13,8 +13,9 @@ root
     * configs - Example configuration file & document
     * models - Example keyword .table files & document
 * custom-commands
-    * deployment 
+    * scripts (scripts common to all apps)
     * hospitality
+        * deployment (azure template, custom commands json)
         * skill
         * visualization
         * regression-test
