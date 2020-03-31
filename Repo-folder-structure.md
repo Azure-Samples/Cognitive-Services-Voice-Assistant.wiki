@@ -18,5 +18,5 @@ root
         * deployment (azure template, custom commands json)
         * skill
         * visualization
-        * regression-test
+        * test
 * bots
