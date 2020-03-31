@@ -20,4 +20,6 @@ root
         * visualization
         * test
             * wav
+    * <another skill>
 * bots
+    * bing
