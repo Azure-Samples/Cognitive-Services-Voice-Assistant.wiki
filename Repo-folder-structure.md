@@ -19,4 +19,5 @@ root
         * skill
         * visualization
         * test
+            * wav
 * bots
