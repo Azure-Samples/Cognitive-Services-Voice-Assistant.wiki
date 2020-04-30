@@ -1,6 +1,8 @@
 Help on [how to write search queries](https://help.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests)
 
-Use this query to triage new issues - [All issues (open and closed)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/issues?q=is%3Aissue)
+[All issues (open and closed)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/issues?q=is%3Aissue)
+
+[Open issues assigned to no one](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) in any project
 
 Project [Open Source Voice Assistant for //build](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2)
 * [Assigned to no one](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=no%3Aassignee)
@@ -10,4 +12,3 @@ Project [Open Source Voice Assistant for //build](https://github.com/Azure-Sampl
 * [Sajjad's work (splumber)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Asplumber)
 * [Darren's work (dargilco)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Adargilco)
 
-[Open issues assigned to no one](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee) in any project
