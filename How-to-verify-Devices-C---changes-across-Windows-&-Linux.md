@@ -4,7 +4,7 @@ WSL 2 was released into the Insider Program last year. With the move to general 
 
 For the official instructions for installing WSL 2, check [Installation Instructions for WSL 2](https://docs.microsoft.com/en-us/windows/wsl/wsl2-install). Following is the process I went through. **Warning! If you already had Ubuntu installed on WSL 1, you may have to completely uninstall and reinstall it.**
 1. Join Windows Insider Program with Slow/Fast Ring and reboot as required. To get on the Slow/Fast Ring, go into **Settings > Update > Windows Insider Program**. You can also search for **Windows Insider Program** from the Start screen.
-2. Run Windows Update to upgrade to Windows 10 version 2004 and reboot as required.
+2. Run Windows Update to upgrade to Windows 10 version 2004 or higher and reboot as required.
 3. In Windows features turn on Virtual Machine Platform and Windows Subsystem for Linux and reboot as required. Open Powershell with admin privileges and run 2 commands below to ensure the 2 turned on features are enabled.\
    Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform\
    Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
