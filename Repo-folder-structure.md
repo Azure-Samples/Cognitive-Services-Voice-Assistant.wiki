@@ -22,4 +22,4 @@ root
             * wav
     * <another skill>
 * bots
-    * bing
+    
