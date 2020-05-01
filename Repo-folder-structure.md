@@ -15,9 +15,10 @@ root
 * custom-commands
     * scripts (scripts common to all apps)
     * hospitality
-        * deployment (azure template, custom commands json)
-        * skill
-        * visualization
+        * deployment (Azure deployment and provisioning scripts)
+        * skill (hold a single file -- the custom command .json file)
+        * visualization (HTML, png)
+        * azure-function
         * test
             * wav
     * <another skill>
