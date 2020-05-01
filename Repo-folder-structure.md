@@ -3,6 +3,7 @@ This is the planned folder structure for this repo
 root
 * docs - Any general docs for the repo, other than the README.md in the root
     * images
+* keyword-models - Example keyword .table files & document
 * clients
     * cpp-console
     * csharp-dotnet-core
@@ -11,7 +12,6 @@ root
     * java-android
     * csharp-uwp
     * configs - Example configuration file & document
-    * models - Example keyword .table files & document
 * custom-commands
     * scripts (scripts common to all apps)
     * hospitality
