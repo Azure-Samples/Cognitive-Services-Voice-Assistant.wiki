@@ -11,7 +11,7 @@ Project [Open Source Voice Assistant for //build](https://github.com/Azure-Sampl
 * [Fan's work (qfweiwei)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Aqfweiwei)
 * [Sajjad's work (splumber)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Asplumber)
 * [Darren's work (dargilco)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Adargilco)
-* [Darren's work (dargilco)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Adargilco)
+* [Jonathan's work (jpalmerdev)](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/projects/2?fullscreen=true&card_filter_query=assignee%3Ajpalmerdev)
 
 
 
