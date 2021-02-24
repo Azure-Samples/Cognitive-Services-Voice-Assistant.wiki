@@ -4,7 +4,7 @@ To deploy a new release for a particular sample code or tool (e.g. Windows Voice
 * Download and unzip the relevant artifact to you local machine (e.g. WindowsVoiceAssistantClient-YYYYMMDD.#.zip for the Windows Voice Assistant Client)
 * Note the build number YYYYMMDD.#
 * Test it thoroughly
-* Check out the Master branch in your local repo, and make sure it's up to date (git pull)
+* Check out the Main branch in your local repo, and make sure it's up to date (git pull)
 * Create a new tag named after the build number, with a message that identifies the sample code. For example:
   * git tag -a 20200410.9 -m "Windows Voice Assistant Client"
 * List tags to make sure it was created:
