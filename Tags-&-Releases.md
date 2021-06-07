@@ -13,7 +13,7 @@ To deploy a new release for a particular sample code or tool (e.g. Windows Voice
   * git push origin 20200410.9
 * Open the [Tags tab](https://github.com/Azure-Samples/Cognitive-Services-Voice-Assistant/tags) on the GitHub repo website
 * You should see the new tag there. Click on the "..." on the right and select "Create release"
-* Fill in the title. It should be the name of the sample code / tool (e.g. "Windows Voice Assistant Client"
+* Fill in the title. It should be the name of the sample code / tool, followed by the version number (e.g. "Windows Voice Assistant Client 1.17"
 * Attach the artifact binary (e.g. WindowsVoiceAssistantClient-YYYYMMDD.#.zip)
 * Leave the box "This is a pre-release" unchecked
 * Press "Publish release".
